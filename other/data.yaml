@@ -1,0 +1,26 @@
+#name: Xiaoli    #符号后边要有空格
+#age: 25
+#spouse:
+#  name: huahua
+#  age: 23
+#children:
+#   - name: lihua
+#     age: 7
+#   - name: li
+#     age: 6
+
+
+#- name: 小张
+#- age: 21
+
+- baseInfo:
+    api_name: 用户登录
+    url: /dar/user/login
+    method: Post
+    header:
+      Content-Type : application/x-www-form-urlencoded;charset=UTF-8
+  testCase:
+    case_name: 用户正常登录
+    data:
+      user_name: test01
+      asswd: admin123"

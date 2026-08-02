@@ -1,0 +1,19 @@
+{
+  "name": "zhangsan",
+  "age": 18,
+  "spouse": {
+    "name": "hauhua",
+    "age": 23
+  },
+  "children": [
+    {
+      "name": "joy",
+      "age": 6
+    },
+    {
+      "name": "lihua",
+      "age": 5
+    }
+  ]
+
+}
